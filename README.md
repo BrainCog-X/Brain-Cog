@@ -15,7 +15,7 @@ BrainCog provides essential and fundamental components to model biological and a
 
 ![image]( http://braincog.ai/static_index/image/github_readme/braincog.png)
 
-Our paper is published in [Patterns](https://www.cell.com/patterns/fulltext/S2666-3899(23)00144-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2666389923001447%3Fshowall%3Dtrue). If you use BrainCog in your research, the following paper can be cited as the source for BrainCog.
+The core architecture paper of BrainCog is published in [Patterns](https://www.cell.com/patterns/fulltext/S2666-3899(23)00144-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2666389923001447%3Fshowall%3Dtrue). If you use BrainCog in your research, the following paper can be cited as the source for BrainCog.
 ```bib
 @article{Zeng2023,
   doi = {10.1016/j.patter.2023.100789},
@@ -165,8 +165,10 @@ Please add our BrainCog Assitant via wechat and we will invite you to our wechat
 
 
 ## Maintenance
-This project is led by 
+This project is with contributions from 
 
-**1.Brain-inspired Cognitive Intelligence Lab, Institute of Automation, Chinese Academy of Sciences http://www.braincog.ai/**
+**1. Brain-inspired Cognitive AI Lab**
 
-**2.Center for Long-term Artificial Intelligence (CLAI) http://long-term-ai.center/**
+**2. Center for Long-term AI (CLAI)**
+
+**3. Gaoling School of AI, Renmin University of China**
